@@ -115,7 +115,8 @@ mavenPublishing {
         name.set("AhmerPdfium")
         description.set("Ahmer Pdfium Library for Android (API 24 binding)")
         inceptionYear.set("2023")
-        url.set("https://github.com/AhmerAfzal1/AhmerPdfium/")
+        // This fork's builds point at the fork; Ahmer Afzal stays the developer below.
+        url.set("https://github.com/Acid-Remap/AhmerPdfium/")
 
         licenses {
             license {
@@ -136,9 +137,9 @@ mavenPublishing {
         }
 
         scm {
-            url.set("https://github.com/AhmerAfzal1/AhmerPdfium/tree/master/libPdfium/")
-            connection.set("scm:git:git://github.com/AhmerAfzal1/AhmerPdfium.git")
-            developerConnection.set("scm:git:ssh://git@github.com/AhmerAfzal1/AhmerPdfium.git")
+            url.set("https://github.com/Acid-Remap/AhmerPdfium/tree/acidremap-local/libPdfium/")
+            connection.set("scm:git:git://github.com/Acid-Remap/AhmerPdfium.git")
+            developerConnection.set("scm:git:ssh://git@github.com/Acid-Remap/AhmerPdfium.git")
         }
     }
 }
